@@ -1,14 +1,22 @@
 # Installation
 
+<!-- 
+## Arch Linux
+
+Will create PKGBUILD and add to AUR soon
+
+## Other
+
+-->
+
 ```console
 git clone https://github.com/ConnerWill/yayfzf.git
 ```
 
-To run this script from anywhere as the current user, source the script in your shell init scripts *(`.zshrc` `.bashrc`)* or symlink/move the script to a directory in your `$PATH`
+To run this script from anywhere as the current user, source the script in your shell startup files *(`.zshrc` `.bashrc`)* or symlink/move the script to a directory in your `$PATH`
 
 
-
-### Adding line to source `yayfzf` to your shell init
+#### Adding line to source `yayfzf` to your shell startup files
 
 
 > zsh
@@ -23,7 +31,7 @@ echo "source (PATH-TO-REPO)/yayfzf/bin/yayfzf" >> "${ZDOTDIR}/.zshrc"
 echo 'source /yayfzf/bin/yayfzf' >> ~/.bashrc
 ```
 
-### Adding script to your `$PATH`
+#### Adding script to your `$PATH`
 
 > > **Assuming *`~/.bin`* is in your PATH**
 
