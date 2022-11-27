@@ -1,4 +1,4 @@
-# Hotkeys
+# Keybindings
 
 There are specific hotkeys that allow you to interact with [yayfzf][github-repo]
 Allowing you to install/remove packages, nagivate and view other packages, and change the fzf window formatting.
@@ -47,26 +47,26 @@ Allowing you to install/remove packages, nagivate and view other packages, and c
 ```manpage
 KEYBINDINGS:
 
-           TAB : Select
-     Shift-TAB : Unselect
-        Ctrl-d : Deselect all
-        Ctrl-i : Install selected
-        Ctrl-r : Uninstall selected
-        Ctrl-u : Update all packages
-        Ctrl-n : History next
-        Ctrl-p : History previous
-        Ctrl-/ : Change layout
-        Ctrl-v : Hide/show preview
-          HOME : Top
-           END : Bottom
-        PAGEUP : Scroll one page up
-      PAGEDOWN : Scroll one page down
-        Ctrl-l : Clear query
- Alt-backspace : Clear query
-      Alt-left : Delete word
-       Ctrl-h  : Show help
-             ? : Show keybindings
-        Ctrl-c : Exit
-        Ctrl-q : Exit
-           ESC : Exit
+                    TAB : Select
+              Shift-TAB : Unselect
+                 Ctrl-d : Deselect all
+                 Ctrl-i : Install selected
+                 Ctrl-r : Uninstall selected
+                 Ctrl-u : Update all packages
+                 Ctrl-n : History next
+                 Ctrl-p : History previous
+                 Ctrl-/ : Change layout
+                 Ctrl-v : Hide/show preview
+                   HOME : Top
+                    END : Bottom
+                 PAGEUP : Scroll one page up
+               PAGEDOWN : Scroll one page down
+                 Ctrl-l : Clear query
+          Alt-backspace : Clear query
+               Alt-left : Delete word
+                Ctrl-h  : Show help
+                      ? : Show keybindings
+                 Ctrl-c : Exit
+                 Ctrl-q : Exit
+                    ESC : Exit
 ```
