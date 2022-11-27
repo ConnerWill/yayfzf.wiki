@@ -13,8 +13,20 @@ Will create PKGBUILD and add to AUR soon
 git clone https://github.com/ConnerWill/yayfzf.git
 ```
 
-To run this script from anywhere as the current user, source the script in your shell startup files *(`.zshrc` `.bashrc`)* or symlink/move the script to a directory in your `$PATH`
+#### Running directly
 
+Once you have cloned this repository, you can either run or source `bin/yayfzf` directly
+
+```console
+./bin/yayfzf
+```
+
+```console
+source ./bin/yayfzf
+yayfzf
+```
+
+To run this script from anywhere as the current user without sourcing `yayfzf` every time a new shell starts, a a line to source the script in your shell startup files *(`.zshrc` `.bashrc`)* or symlink/move the script to a directory in your `$PATH`
 
 #### Adding line to source `yayfzf` to your shell startup files
 
