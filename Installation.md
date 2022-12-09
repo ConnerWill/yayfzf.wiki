@@ -1,6 +1,6 @@
 # Installation
 
-<!-- 
+<!--
 ## Arch Linux
 
 Will create PKGBUILD and add to AUR soon
