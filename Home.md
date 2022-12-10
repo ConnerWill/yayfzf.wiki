@@ -14,6 +14,7 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
 
+# Table Of Contents
 
 * [Installation](./Installation)
   * [Arch Linux](./Installation#arch-linux)
