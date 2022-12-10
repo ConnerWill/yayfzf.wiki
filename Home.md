@@ -16,6 +16,7 @@ Welcome to the yayfzf wiki!
   * [Source](./Installation#source)
   * [No Installation](./Installation#no-installation)
 * [Keybindings](./Keybindings)
+* [Colors](./Colors)
 * [Customization](./Customization)
 * [Contributing](./Contributing)
 
