@@ -2,6 +2,9 @@
 
 # **ｙａｙｆｚｆ  ｗｉｋｉ**
 
+> *Welcome to the **yayfzf** wiki!*
+
+
 <img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
 
 | ![demo screenshot][screenshot-1-url] | ![demo screenshot_old-theme][screenshot-2-url] |
@@ -11,7 +14,6 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
 
-Welcome to the yayfzf wiki!
 
 * [Installation](./Installation)
   * [Arch Linux](./Installation#arch-linux)
