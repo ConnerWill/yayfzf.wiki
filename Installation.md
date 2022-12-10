@@ -1,62 +1,82 @@
 # Installation
 
-<!--
+<img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
+
 ## Arch Linux
 
-Will create PKGBUILD and add to AUR soon
+### yay
 
-## Other
-
--->
-
-```console
-git clone https://github.com/ConnerWill/yayfzf.git
+```shell
+yay -S yayfzf
 ```
 
-#### Running directly
+<img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
 
-Once you have cloned this repository, you can either run or source `bin/yayfzf` directly
+## Source
 
-```console
+```shell
+git clone https://github.com/ConnerWill/yayfzf.git
+cd yayfzf
+sudo make install
+```
+
+<img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
+
+## No Installation
+
+### Running directly
+
+> See also: [Adding To PATH](####adding-to-path)
+
+```shell
+git clone https://github.com/ConnerWill/yayfzf.git
+cd yayfzf
 ./bin/yayfzf
 ```
 
-```console
+#### Adding To $PATH
+
+*(Assuming **`~/.bin`** is in your **`$PATH`**)*
+
+> Symbolic linking to `~/.bin`
+
+```shell
+ln -s ./bin/yayfzf ~/.bin/
+```
+> Copy/Move to `~/.bin`
+
+```shell
+cp ./bin/yayfzf ~/.bin/
+```
+
+### Sourcing
+
+> See also: [Adding To Shell Startup](####adding-to-shell-startup)
+
+```shell
+git clone https://github.com/ConnerWill/yayfzf.git
+cd yayfzf
 source ./bin/yayfzf
 yayfzf
 ```
 
-To run this script from anywhere as the current user without sourcing `yayfzf` every time a new shell starts, a a line to source the script in your shell startup files *(`.zshrc` `.bashrc`)* or symlink/move the script to a directory in your `$PATH`
+#### Adding To Shell Startup
 
-#### Adding line to source `yayfzf` to your shell startup files
+To run this script from anywhere as the current user without sourcing `yayfzf` every time a new shell starts, add a line to source the script in your shell startup files *(`.zshrc` `.bashrc`)* or symlink/move the script to a directory in your `$PATH`
 
-
-> zsh
+> Zsh
 
 ```shell
 echo "source (PATH-TO-REPO)/yayfzf/bin/yayfzf" >> "${ZDOTDIR}/.zshrc"
 ```
 
-> bash
+> Bash
 
 ```shell
 echo 'source /yayfzf/bin/yayfzf' >> ~/.bashrc
 ```
 
-#### Adding script to your `$PATH`
-
-> > **Assuming *`~/.bin`* is in your PATH**
-
-> Symbolic linking to `~/.bin`
-
-```shell
-ln -s ./yayfzf/bin/yayfzf ~/.bin/
-```
-> Copy/Move to `~/.bin`
-
-```shell
-cp ./yayfzf/bin/yayfzf ~/.bin/
-```
+<img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
 
 ## Dependencies
 
@@ -65,6 +85,7 @@ cp ./yayfzf/bin/yayfzf ~/.bin/
 
 *Make sure you have **[fzf][fzf-url]** and **[yay][yay-url]** installed as they are the meat and potatoes of this script*
 
+<img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
 
 <!-- LINKS -->
 [github-repo]: https://github.com/ConnerWill/yayfzf
@@ -82,11 +103,9 @@ cp ./yayfzf/bin/yayfzf ~/.bin/
 [license-badge]: https://img.shields.io/github/license/ConnerWill/yayfzf
 [license]: https://github.com/ConnerWill/yayfzf/blob/main/docs/LICENSE
 [github-repo-stars-badge]: https://img.shields.io/github/stars/ConnerWill/yayfzf?style=social
-
 [rainbow-line]: https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png
 [wiki-url]: https://github.com/ConnerWill/yayfzf/wiki
 [wiki-customization-url]: https://github.com/ConnerWill/yayfzf/wiki/Customization
-
 [fzf-url]: httaps://github.com/junegunn/fzf
 [yay-url]: https://github.com/Jguer/yay
 [yayfzf-source]: https://github.com/ConnerWill/yayfzf/blob/main/bin/yayfzf
