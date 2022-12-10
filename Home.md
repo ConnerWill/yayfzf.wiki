@@ -2,7 +2,7 @@
 
 # **ｙａｙｆｚｆ**
 
-| ![demo screenshot](/assets/demo-screenshot.png) | ![demo screenshot_old-theme](/assets/demo-screenshot-OLDTHEME.png) |
+| ![demo screenshot][screenshot-1-url] | ![demo screenshot_old-theme][screenshot-2-url] |
 | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 
 </div>
@@ -22,6 +22,8 @@ Welcome to the yayfzf wiki!
 
 <!-- LINKS -->
 [github-repo]: https://github.com/ConnerWill/yayfzf
+[screenshot-1-url]: https://github.com/ConnerWill/yayfzf/raw/main/assets/demo-screenshot.png
+[screenshot-2-url]: https://github.com/ConnerWill/yayfzf/raw/main/assets/demo-screenshot-OLDTHEME.png
 [shellcheck-badge]: https://github.com/ConnerWill/yayfzf/actions/workflows/shellcheck.yml/badge.svg
 [shellcheck-workflow]: https://github.com/ConnerWill/yayfzf/actions/workflows/shellcheck.yml
 [github-top-language-badge]: https://img.shields.io/github/languages/top/ConnerWill/yayfzf
