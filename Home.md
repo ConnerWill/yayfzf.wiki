@@ -1,1 +1,16 @@
 Welcome to the yayfzf wiki!
+
+* [Installation](#installation)
+  * [Dependencies](#dependencies)
+  * [Arch Linux](#arch-linux)
+    * [yay](#yay)
+  * [Source](#source)
+  * [No Installation](#no-installation)
+    * [Running directly](#running-directly)
+      * [Adding To $PATH](#adding-to-path)
+    * [Sourcing](#sourcing)
+      * [Adding To Shell Startup](#adding-to-shell-startup)
+* [Keybindings](#keybindings)
+* [Customization](#customization)
+  * [Using a Different Package Manager](#using-a-different-package-manager)
+  * [Contributing](#contributing)
