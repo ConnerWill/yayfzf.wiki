@@ -2,6 +2,8 @@
 
 # **ｙａｙｆｚｆ  ｗｉｋｉ**
 
+<img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
+
 | ![demo screenshot][screenshot-1-url] | ![demo screenshot_old-theme][screenshot-2-url] |
 | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 
