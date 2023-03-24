@@ -24,6 +24,7 @@
 * [Colors](./Colors)
 * [Customization](./Customization)
 * [Screenshots](./Screenshots)
+* [Errors](./Errors)
 * [Contributing](./Contributing)
 
 <img width="100%" src="https://raw.githubusercontent.com/ConnerWill/Project-Template/main/assets/lines/rainbow.png">
