@@ -1,6 +1,6 @@
 <div align="center">
+ <kbd>
  <span>
-  <kbd>
    <a href="https://github.com/ConnerWill/yayfzf/wiki"><kbd> Home </kbd></a>
    <a href="https://github.com/ConnerWill/yayfzf/wiki/Colors"><kbd> Colors </kbd></a>
    <a href="https://github.com/ConnerWill/yayfzf/wiki/Keybindings"><kbd> Keybindings </kbd></a>
@@ -17,6 +17,6 @@
    <a href="https://gist.github.com/ConnerWill"><kbd> Gists </kbd></a>
    <a href="https://dampsock.com"><kbd> dampsock.com </kbd></a>
    <a href="https://connerwill.com"><kbd> connerwill.com </kbd></a>
-  </kbd>
  </span>
+ </kbd>
 </div>
