@@ -2,7 +2,7 @@
 
 For color customization, see the [Customization][wiki-customization-url] wiki page
 
-## No Colors
+# No Colors
 
 [yayfzf][github-repo] respects the environment variable [`NO_COLOR`][no-color-url]
 
