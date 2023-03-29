@@ -4,8 +4,7 @@ For color customization, see the [Customization][wiki-customization-url] wiki pa
 
 # No Colors
 
-**[yayfzf][github-repo]** respects the environment variable
-:[NO_COLOR][no-color-url]
+[yayfzf][github-repo] respects the environment variable [`NO_COLOR`][no-color-url]
 
 Setting this environment variable will disable the use of color
 
