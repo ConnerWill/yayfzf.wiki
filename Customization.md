@@ -102,8 +102,7 @@ To use different colors, edit the [yayfzf][yayfzf-source] file and modify the *y
 
 ## No Colors
 
-**[yayfzf][github-repo]** respects the environment variable
-:[NO_COLOR][no-color-url]
+**[yayfzf][github-repo]** respects the environment variable [NO_COLOR][no-color-url]
 
 Setting this environment variable will disable the use of color
 
