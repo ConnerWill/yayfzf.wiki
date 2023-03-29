@@ -1,6 +1,4 @@
-# Customization
-
-## Using a Different Package Manager
+# Using a Different Package Manager
 
 This script is setup to use [yay][yay-url] as the package manager.
 
@@ -39,6 +37,72 @@ Replace `detailedPreview` with the command to view extra details about the packa
 
 > *In the future I intend to adapt the script to be compatible with other distros/package managers.*
 
+---
+
+# Colors
+
+
+## FZF Colors
+
+To use different colors for *fzf*, edit the [yayfzf][yayfzf-source] file and modify the *fzf colors* using hexidecimal as shown below
+
+```sh
+  ## fzf colors
+  ## Set environment variable 'yayfzf_colortheme' to a list of fzf colors to override default theme below
+  if [[ -z "${yayfzf_colortheme}" ]]; then
+    yayfzf_colortheme="hl:italic:#FFFF00,hl+:bold:underline:#FF0000"
+    yayfzf_colortheme="${yayfzf_colortheme},fg:#98A0C5,fg+:bold:underline:#FFFFFF"
+    yayfzf_colortheme="${yayfzf_colortheme},bg:#13172A,bg+:#0F1222"
+    yayfzf_colortheme="${yayfzf_colortheme},border:#75A2F7,label:bold:#75A2F7"
+    yayfzf_colortheme="${yayfzf_colortheme},preview-fg:bold:#C0CAF5,preview-bg:#0F1222"
+    yayfzf_colortheme="${yayfzf_colortheme},marker:#00FF00,gutter:#0F1222,pointer:#FF0000"
+    yayfzf_colortheme="${yayfzf_colortheme},query:#FF0000,info:italic:#98A0C5,spinner:#00FFFF,header:italic:#75A2F7"
+  fi
+```
+
+## Other Colors
+
+To use different colors, edit the [yayfzf][yayfzf-source] file and modify the *yay colors* using ANSI Escape Sequences as shown below
+
+```sh
+  ## yay colors
+  COLOR_WHEN="always"
+  ## yayfzf colors
+  yayfzf_color[Reset]='\x1B[0m'              # Reset Colors/Styles
+  yayfzf_color[reset]='\x1B[0m'              #
+  yayfzf_color[Bold]='\x1B[1m'               # Bold style
+  yayfzf_color[bold]='\x1B[1m'               #
+  yayfzf_color[Italic]='\x1B[3m'             # Italic style
+  yayfzf_color[italic]='\x1B[3m'             #
+  yayfzf_color[Underline]='\x1B[4m'          # Underline style
+  yayfzf_color[underline]='\x1B[4m'          #
+  yayfzf_color[Black]='\x1B[38;5;0m'         # Foreground color
+  yayfzf_color[Gray]='\x1B[38;5;245m'        #
+  yayfzf_color[DarkGray]='\x1B[38;5;8m'      #
+  yayfzf_color[White]='\x1B[38;5;15m'        #
+  yayfzf_color[Red]='\x1B[38;5;196m'         #
+  yayfzf_color[Green]='\x1B[38;5;46m'        #
+  yayfzf_color[Yellow]='\x1B[38;5;190m'      #
+  yayfzf_color[Blue]='\x1B[38;5;33m'         #
+  yayfzf_color[Purple]='\x1B[38;5;93m'       #
+  yayfzf_color[Magenta]='\x1B[38;5;201m'     #
+  yayfzf_color[Cyan]='\x1B[38;5;87m'         #
+  yayfzf_color[BG_Black]='\x1B[48;5;0m'      # Background color
+  yayfzf_color[BG_Gray]='\x1B[48;5;245m'     #
+  yayfzf_color[BG_DarkGray]='\x1B[48;5;8m'   #
+  yayfzf_color[BG_White]='\x1B[48;5;15m'     #
+  yayfzf_color[BG_Red]='\x1B[48;5;196m'      #
+  yayfzf_color[BG_Green]='\x1B[48;5;46m'     #
+  yayfzf_color[BG_Yellow]='\x1B[48;5;190m'   #
+  yayfzf_color[BG_Blue]='\x1B[48;5;33m'      #
+  yayfzf_color[BG_Purple]='\x1B[48;5;93m'    #
+  yayfzf_color[BG_Magenta]='\x1B[48;5;201m'  #
+  yayfzf_color[BG_Cyan]='\x1B[48;5;87m'      #
+else
+ yayfzf_colortheme="fg:#FFFFFF"
+ COLOR_WHEN="never"
+fi
+```
 
 <!-- LINKS -->
 [github-repo]: https://github.com/ConnerWill/yayfzf

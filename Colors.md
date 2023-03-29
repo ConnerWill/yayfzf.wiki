@@ -13,6 +13,12 @@
 
 </div>
 
+---
+
+# Color Customization
+
+For color customization, see the [Customization][wiki-customization-url] wiki page
+
 <!-- LINKS -->
 [github-repo]: https://github.com/ConnerWill/yayfzf
 [screenshot-1-url]: https://github.com/ConnerWill/yayfzf/raw/main/assets/demo-screenshot.png
