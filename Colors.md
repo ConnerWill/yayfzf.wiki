@@ -4,7 +4,7 @@ For color customization, see the [Customization][wiki-customization-url] wiki pa
 
 # No Colors
 
-[yayfzf][github-repo] respects the environment variable [`NO_COLOR`][no-color-url]
+[yayfzf][github-repo] respects the environment variable [NO_COLOR][no-color-url]
 
 Setting this environment variable will disable the use of color
 
@@ -58,3 +58,5 @@ export NO_COLOR=1
 [fzf-url]: httaps://github.com/junegunn/fzf
 [yay-url]: https://github.com/Jguer/yay
 [yayfzf-source]: https://github.com/ConnerWill/yayfzf/blob/main/bin/yayfzf
+
+[no-color-url]: https://no-color.org
