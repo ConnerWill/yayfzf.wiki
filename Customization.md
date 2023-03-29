@@ -102,11 +102,11 @@ To use different colors, edit the [yayfzf][yayfzf-source] file and modify the *y
 
 ## No Colors
 
-[yayfzf][github-repo] respects the environment variable [`NO_COLOR`][no-color-url]
+**[yayfzf][github-repo]** respects the environment variable ***[NO_COLOR][no-color-url]***
 
 Setting this environment variable will disable the use of color
 
-Here is an example of setting the [`NO_COLOR`][no-color-url] environment variable:
+Here is an example of setting the ***[NO_COLOR][no-color-url]*** environment variable:
 
 ```sh
 export NO_COLOR=1
