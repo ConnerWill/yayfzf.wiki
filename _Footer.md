@@ -1,13 +1,14 @@
 <div align="center">
  <span>
    <a href="https://github.com/ConnerWill/yayfzf/wiki"><kbd> Home </kbd></a>
+   <a href="https://github.com/ConnerWill/yayfzf/wiki/Contributing"><kbd> Contributing </kbd></a>
    <a href="https://github.com/ConnerWill/yayfzf/wiki/Colors"><kbd> Colors </kbd></a>
+   <a href="https://github.com/ConnerWill/yayfzf/wiki/Customization"><kbd> Customization </kbd></a>
+   <a href="https://github.com/ConnerWill/yayfzf/wiki/Errors"><kbd> Errors </kbd></a>
+   <a href="https://github.com/ConnerWill/yayfzf/wiki/Installation"><kbd> Installation </kbd></a>
    <a href="https://github.com/ConnerWill/yayfzf/wiki/Keybindings"><kbd> Keybindings </kbd></a>
    <a href="https://github.com/ConnerWill/yayfzf/wiki/Screenshots"><kbd> Screenshots </kbd></a>
-   <a href="https://github.com/ConnerWill/yayfzf/wiki/Installation"><kbd> Installation </kbd></a>
-   <a href="https://github.com/ConnerWill/yayfzf/wiki/Errors"><kbd> Errors </kbd></a>
-   <a href="https://github.com/ConnerWill/yayfzf/wiki/Customization"><kbd> Customization </kbd></a>
-   <a href="https://github.com/ConnerWill/yayfzf/wiki/Contributing"><kbd> Contributing </kbd></a>
+   
    <br>
    <br>
    <a href="https://github.com/ConnerWill"><kbd> GitHub </kbd></a>
