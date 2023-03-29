@@ -98,11 +98,21 @@ To use different colors, edit the [yayfzf][yayfzf-source] file and modify the *y
   yayfzf_color[BG_Purple]='\x1B[48;5;93m'    #
   yayfzf_color[BG_Magenta]='\x1B[48;5;201m'  #
   yayfzf_color[BG_Cyan]='\x1B[48;5;87m'      #
-else
- yayfzf_colortheme="fg:#FFFFFF"
- COLOR_WHEN="never"
-fi
 ```
+
+## No Colors
+
+[yayfzf][github-repo] respects the environment variable [`NO_COLOR`][no-color-url]
+
+Setting this environment variable will disable the use of color
+
+Here is an example of setting the [`NO_COLOR`][no-color-url] environment variable:
+
+```sh
+export NO_COLOR=1
+```
+
+
 
 <!-- LINKS -->
 [github-repo]: https://github.com/ConnerWill/yayfzf
@@ -128,3 +138,5 @@ fi
 [fzf-url]: httaps://github.com/junegunn/fzf
 [yay-url]: https://github.com/Jguer/yay
 [yayfzf-source]: https://github.com/ConnerWill/yayfzf/blob/main/bin/yayfzf
+
+[no-color-url]: https://no-color.org
