@@ -2,12 +2,27 @@
 
 <div align="center">
 
+> Default color scheme
+
 | ![demo screenshot][screenshot-1-url] |
 | ----------------------------------------------------------------------------------------------------------------------- |
 
+---
+
+> Old color scheme
 
 | ![demo screenshot_old-theme][screenshot-2-url] |
 | ------------------------------------------------------------------------------------------------------------------------ |
+
+---
+
+> yayfzf from a TTY
+
+| ![demo screenshot_TTY][screenshot-3-url] |
+| ------------------------------------------------------------------------------------------------------------------------ |
+
+---
+
 
 </div>
 
@@ -15,6 +30,7 @@
 [github-repo]: https://github.com/ConnerWill/yayfzf
 [screenshot-1-url]: https://github.com/ConnerWill/yayfzf/raw/main/assets/demo-screenshot.png
 [screenshot-2-url]: https://github.com/ConnerWill/yayfzf/raw/main/assets/demo-screenshot-OLDTHEME.png
+[screenshot-3-url]: https://github.com/ConnerWill/yayfzf/raw/main/assets/demo-screenshot-TTY.png
 [shellcheck-badge]: https://github.com/ConnerWill/yayfzf/actions/workflows/shellcheck.yml/badge.svg
 [shellcheck-workflow]: https://github.com/ConnerWill/yayfzf/actions/workflows/shellcheck.yml
 [github-top-language-badge]: https://img.shields.io/github/languages/top/ConnerWill/yayfzf
