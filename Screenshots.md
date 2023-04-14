@@ -2,21 +2,21 @@
 
 <div align="center">
 
-> Default color scheme
+### Default color scheme
 
 | ![demo screenshot][screenshot-1-url] |
 | ----------------------------------------------------------------------------------------------------------------------- |
 
 ---
 
-> Old color scheme
+### Old color scheme
 
 | ![demo screenshot_old-theme][screenshot-2-url] |
 | ------------------------------------------------------------------------------------------------------------------------ |
 
 ---
 
-> yayfzf from a TTY
+### yayfzf from a TTY
 
 | ![demo screenshot_TTY][screenshot-3-url] |
 | ------------------------------------------------------------------------------------------------------------------------ |
