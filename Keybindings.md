@@ -3,6 +3,8 @@
 There are specific hotkeys that allow you to interact with [yayfzf][github-repo]
 Allowing you to install/remove packages, nagivate and view other packages, and change the fzf window formatting.
 
+---
+
 > *Here is a list of the default hotkeys*
 
 <kbd>`TAB`</kbd>+<kbd>`d`</kbd> : Select
@@ -43,6 +45,7 @@ Allowing you to install/remove packages, nagivate and view other packages, and c
 
 <kbd>`ESC`</kbd> : Exit
 
+---
 
 ```manpage
 KEYBINDINGS:
@@ -71,6 +74,7 @@ KEYBINDINGS:
                     ESC : Exit
 ```
 
+---
 
 <!-- LINKS -->
 [github-repo]: https://github.com/ConnerWill/yayfzf
