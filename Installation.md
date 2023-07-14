@@ -9,13 +9,13 @@
 
 *Make sure you have **[fzf][fzf-url]** and **[yay][yay-url]** installed as they are the meat and potatoes of this script*
 
-### fzf
+#### fzf
 
 ```bash
 sudo pacman -S fzf
 ```
 
-### yay
+#### yay
 
 ```bash
 sudo pacman -S --needed git base-devel
